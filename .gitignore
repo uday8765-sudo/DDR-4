@@ -1,0 +1,155 @@
+##############################################
+# VLSI / ASIC / FPGA Project .gitignore
+##############################################
+
+### --- Simulation Outputs ---
+*.vcd
+*.fst
+*.fsdb
+*.shm
+*.shm.db
+*.wlf
+*.wdb
+*.trn
+*.log
+*.sim
+*.simv
+simv
+simv.daidir/
+csrc/
+*.vpd
+transcript
+vsim.wlf
+*.mti
+work/
+ucli.key
+*.vstf
+
+### --- Icarus Verilog / Verilator ---
+*.vvp
+a.out
+obj_dir/
+*.vpi
+
+### --- ModelSim / QuestaSim ---
+modelsim.ini
+*.mti
+transcript
+vsim_stacktrace.vstf
+
+### --- Synopsys VCS ---
+DVEfiles/
+ucli.key
+*.tmp
+*.vdb
+vc_hdrs.h
+
+### --- Cadence (Xcelium/Incisive/Genus/Innovus) ---
+INCA_libs/
+xcelium.d/
+*.diag
+*.dsn
+*.key
+*.log
+waves.shm/
+*.trn
+*.pkg
+cds.lib
+hdl.var
+.simvision/
+*.svcf
+*.tcl.rpt
+
+### --- Synthesis Reports/Outputs ---
+*.rpt
+*.chk
+*.mr
+*.rep
+*.summary
+*.timing
+*.constraints_report
+outputs/
+reports/
+
+### --- Place & Route / Physical Design ---
+*.def
+*.gds
+*.gds2
+*.gds.gz
+*.oas
+*.lef
+*.spef
+*.sdf
+*.dspf
+*.sp
+*.spi
+*.cdl
+*.ptr
+*.enc
+*.enc.dat
+*.plt
+*.pl
+*.qor
+*.congestion
+*.drc
+*.lvs
+*.antenna
+
+### --- Yosys / OpenROAD / OpenLane ---
+*.json.bak
+build/
+run/
+results/
+reports/
+logs/
+tmp/
+*.log
+*.blif
+
+### --- Waveform Viewers ---
+*.gtkw
+*.fst
+*.vzt
+
+### --- Formal Verification ---
+*.pgv
+*.fv
+*.formal
+
+### --- Static Timing Analysis (PrimeTime etc.) ---
+*.tim
+*.si2out
+*.pt.log
+*.sdc.bak
+
+### --- Backup / Temp / Editor Files ---
+*.bak
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.orig
+
+### --- Python (for scripting/automation in flow) ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+### --- License / Config (avoid leaking local paths) ---
+*.lic
+*.cfg.local
+.env
+
+### --- IDE / Editor ---
+.vscode/
+.idea/
+*.iml
+
+### --- Misc generated/scratch dirs ---
+scratch/
+*.history
+*.bak/
+core.*
